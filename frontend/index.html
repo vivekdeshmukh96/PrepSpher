@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Interview System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- Charts logic -->
+<script src="charts.js"></script>
+
+<!-- Interview logic -->
+<script src="script.js"></script>
+
+<div class="chat-container">
+
+    <div class="header">🤖 AI Interviewer</div>
+
+    <div class="skill" id="skill">General</div>
+
+    <div class="ai-voice">
+        <div class="ai-text" id="question">
+            Click Start Interview to begin
+        </div>
+    </div>
+
+    <div class="user-area">
+        <div class="user-label">You said:</div>
+        <div class="user-text" id="transcript"></div>
+    </div>
+
+    <div id="recordingStatus" class="idle">
+        ● Not Recording
+    </div>
+
+    <div class="controls">
+        <button onclick="startInterview()">Start Interview</button>
+    </div>
+<!-- 📊 REPORT SECTION (Hidden initially) -->
+<div id="reportSection" style="display:none; margin-top:20px;">
+
+    <h3>📈 Interview Analysis</h3>
+
+    <canvas id="radarChart" width="300" height="300"></canvas>
+    <canvas id="barChart" width="300" height="200"></canvas>
+
+    <div id="pdfLink" style="margin-top:15px;"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
